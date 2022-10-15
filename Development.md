@@ -1,4 +1,4 @@
-The base can be found here:  https://github.com/simplesamlphp/xml-common/wiki/Testing
+The base can be found here:  https://github.com/simplesamlphp/xml-common/wiki/Development
 
 This library has one big exception for `testUnmarshalling`:
 
